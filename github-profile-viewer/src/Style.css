@@ -1,0 +1,122 @@
+body{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  background-color: #fef9f4;
+
+}
+
+.header{
+  background-color: #ff6b6b;
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+h1{
+  margin: 0%;
+  text-align: center;
+}
+
+.profiles{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+img{
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  border: 3px solid #1dd1a1;
+}
+
+.card{
+  padding: 20px;
+  margin-top: 20px;
+  margin-right: 20px;
+  background-color: #ffffff;
+  border: 2px solid #ffd8a8;
+  box-shadow: 0px 6px 12px rgba(255, 107, 107, 0.2);
+    /* smooth transition */
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+
+.card:hover{
+   transform: translateY(-10px) scale(1.03); /* slight lift + zoom */
+  box-shadow: 0px 12px 20px rgba(255, 107, 107, 0.35);
+}
+
+.card h2{
+  color: #31b7dc;
+  font-size: 30px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+a{
+  text-decoration: none;
+  font-size: larger;
+  color: #e84393;
+  font-weight: bold;
+}
+
+a:hover {
+  color: #d63078;
+}
+
+.searchbar{
+  margin: 20px;
+  text-align: center;
+}
+
+.searchbar input{
+  margin-right: 15px;
+  height: 25px;
+  width: 230px;
+  font-size: 20px;
+  padding: 5px;
+  background-color: white;
+}
+
+.searchbar input:focus {
+  border-color: #ff9f43;
+  box-shadow: 0 0 6px #ffd8a8;
+}
+
+button{
+  height: 35px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 18px;
+  background-color: #1dd1a1;
+  color: white;
+  text-shadow: 1px 1px black;
+}
+
+button:hover{
+  background-color: #10ac84;
+}
+
+.loading{
+  font-size: 40px;
+  font-weight: bold;
+  color: rgb(103, 161, 15);
+  background-color: rgb(241, 240, 239);
+  border-radius: 10px;
+}
+
+P{
+  padding: 10px;
+}
+
+.error_message p {
+  font-weight: bold;
+  font-size: 40px;
+  color: red;
+  background-color: rgb(241, 240, 239);
+  border-radius: 10px;
+}
+
